@@ -1,0 +1,13 @@
+# <type>(<scope>): <summary>
+#
+# Summary: imperative mood, no trailing period, 72 characters max.
+# Body: why the change matters, wrapped at 72 columns.
+# Footer: references and breaking-change notes.
+#
+# Types: feat fix docs test refactor chore perf
+# Scopes: run lib/scopes.sh list
+#
+# Scope: @SCOPE@
+# @HINT@
+#
+# Lines starting with # are removed by git.

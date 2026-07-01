@@ -1,0 +1,13 @@
+# name|summary|example
+cli|command line flags and argument parsing|cli: add --dry-run flag
+template|commit template rendering and placeholders|template: prefill the scope hint
+scopes|scope list maintenance|scopes: add a release scope
+install|installer and git config wiring|install: back up the previous template
+docs|README and inline documentation|docs: describe exit codes
+test|test runner and fixtures|test: cover an unknown scope
+hooks|git hooks and pre-commit checks|hooks: block subjects over 72 chars
+ci|pipeline configuration and caching|ci: cache the scope file
+release|versioning and changelog entries|release: cut 0.2.0
+deps|dependency and tool updates|deps: bump the shellcheck pin
+config|config file parsing and defaults|config: honour SCOPES_FILE
+logging|log output and verbosity|logging: quiet the dry-run output
