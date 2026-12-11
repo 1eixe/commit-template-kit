@@ -38,6 +38,7 @@ expect_contains() {
 
 TEMPLATE="$ROOT/lib/template.sh"
 INSTALL="$ROOT/install.sh"
+LONG_SUBJECT="feat(cli): $(printf 'x%.0s' {1..80})"
 
 expect_success "scope list has entries" scope_names
 expect_contains "cli scope is listed" "cli" "$(scope_names)"
@@ -49,6 +50,7 @@ expect_contains "scope example is readable" "prefill" "$(scope_field template 3)
 
 expect_success "subject check passes" "$TEMPLATE" -m "feat(cli): add dry run"
 expect_failure "period in subject is rejected" "$TEMPLATE" -m "feat(cli): add dry run."
+expect_failure "long subject is rejected" "$TEMPLATE" -m "$LONG_SUBJECT"
 expect_failure "unknown type is rejected" "$TEMPLATE" -m "nonsense(cli): add dry run"
 expect_failure "empty subject is rejected" "$TEMPLATE" -m ""
 
